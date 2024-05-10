@@ -119,6 +119,9 @@ class ImperfectCopyOpponent(BaseStrategy):
 Am realizat o comparație între toate startegiile pe care le avem:
 ![image](https://github.com/andlft/peace-war-game-simulator/assets/95495921/35e65cf1-d30e-4754-a65d-259fc4cc6324)
 
+O Comparație între toate strategiile generate de ChatGPT:
+![image](https://github.com/andlft/peace-war-game-simulator/assets/95495921/fe8010e5-b35e-4a71-ad45-cf69f10bf6e0)
+
 Putem observa faptul că nu există diferențe mari între startegii, cele mai bune strategii fiind acelea care favorizează necooperarea. Întrucât acest joc este cunoscut foarte bine, toate strategiile sunt deja existente și explicate ceea ce face pentru AI aproape imposibilă generarea de noi startegii.
 
 ### Concluzii
