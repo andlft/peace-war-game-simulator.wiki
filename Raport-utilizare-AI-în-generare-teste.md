@@ -124,7 +124,7 @@ Putem observa faptul că nu există diferențe mari între startegii, cele mai b
 ### Concluzii
 
 ChatGPT a avut dificultăți în generarea de noi startegii, de cele mai multe ori oferind startegii cu nume diferite dar care aveau abordări identice și startegii pe care le avem deja implementate: tit for tat(copy opponent), Holds Grudges, random choice.
-De asemenea, i-am oferit lui ChatGPT startegii pe care să le implementeze pe modelul nostru dar testele oferite nu mergeau și au trebui corectate manual. În implementarea dată de AI nu existau probleme de logică, ci la partea de POO care nu facea posibilă mergerea programului.
+De asemenea, i-am oferit lui ChatGPT startegii pe care să le implementeze pe modelul nostru dar testele oferite nu rulau și au trebuit corectate manual. În implementarea dată de AI nu existau probleme de logică, ci la partea de POO care nu facea posibilă rularea programului.
 
 
 ## Referințe
