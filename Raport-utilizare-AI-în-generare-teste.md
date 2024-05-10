@@ -1,5 +1,3 @@
-# Raport utilizare AI în generare teste
-
 În realizarea proiectului am utilizat ChatGPT în crearea de noi teste bazate pe strategii oferite de noi dar și altele cu strategii oferite de el însuși. Aceasta a fost utilă în îmbunătățirea și diversificarea testelor deja realizate de noi manual. De asemenea, am comparat testele generate de AI cu cele create de noi pentru a observa dacă există diferențe de performanță.
 
 ## Teste generate de AI
