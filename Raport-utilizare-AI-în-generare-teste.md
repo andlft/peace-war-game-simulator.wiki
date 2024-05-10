@@ -115,4 +115,19 @@ class ImperfectCopyOpponent(BaseStrategy):
         return True
 ```
 
-## Comparații între teste
+## Comparații între teste și concluzii
+### Comparație
+
+Am realizat o comparație între toate startegiile pe care le avem:
+![image](https://github.com/andlft/peace-war-game-simulator/assets/95495921/35e65cf1-d30e-4754-a65d-259fc4cc6324)
+
+Putem observa faptul că nu există diferențe mari între startegii, cele mai bune strategii fiind acelea care favorizează necooperarea. Întrucât acest joc este cunoscut foarte bine, toate strategiile sunt deja existente și explicate ceea ce face pentru AI aproape imposibilă generarea de noi startegii.
+
+### Concluzii
+
+ChatGPT a avut dificultăți în generarea de noi startegii, de cele mai multe ori oferind startegii cu nume diferite dar care aveau abordări identice și startegii pe care le avem deja implementate: tit for tat(copy opponent), Holds Grudges, random choice.
+De asemenea, i-am oferit lui ChatGPT startegii pe care să le implementeze pe modelul nostru dar testele oferite nu mergeau și au trebui corectate manual. În implementarea dată de AI nu existau probleme de logică, ci la partea de POO care nu facea posibilă mergerea programului.
+
+
+## Referințe
+[1] Steven Kuhn, "Strategies for the Iterated Prisoner's Dilemma",  https://plato.stanford.edu/entries/prisoner-dilemma/strategy-table.html, Data ultimei accesări: 5/10/2025
